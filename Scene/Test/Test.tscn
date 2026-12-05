@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bg2mhw5v1bl2a"]
+
+[ext_resource type="PackedScene" uid="uid://cbugkholjgcmx" path="res://Scene/Book/Book.tscn" id="1_0lwbr"]
+[ext_resource type="Resource" uid="uid://dyhn8xch2pyo0" path="res://Resource/BookData/Test_Book.tres" id="2_ajmn7"]
+[ext_resource type="Resource" uid="uid://cpa4ddb6q1ycf" path="res://Resource/BookData/Orlam.tres" id="3_os4f8"]
+
+[node name="Test" type="Node3D" unique_id=459415620]
+
+[node name="book2" parent="." unique_id=2082488170 instance=ExtResource("1_0lwbr")]
+transform = Transform3D(-0.41568133, 0, -0.90951025, 0, 1, 0, 0.90951025, 0, -0.41568133, -0.21768993, 0, -0.0014098883)
+Data = ExtResource("3_os4f8")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1847429545]
+transform = Transform3D(0.9943451, 0, 0.106196776, 0, 1, 0, -0.106196776, 0, 0.9943451, 0, 0, 0.6818704)
+
+[node name="book" parent="." unique_id=187453097 instance=ExtResource("1_0lwbr")]
+transform = Transform3D(-0.72524065, 0, 0.68849546, 0, 1, 0, -0.68849546, 0, -0.72524065, 0.08791444, 0, -0.2778418)
+Data = ExtResource("2_ajmn7")
