@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://cbugkholjgcmx"]
 
-[ext_resource type="Script" uid="uid://du2l2c1lflqko" path="res://Scene/Book/Book.cs" id="2_bujhl"]
+[ext_resource type="Script" uid="uid://du2l2c1lflqko" path="res://Scene/Object/Book/Book.cs" id="2_bujhl"]
 [ext_resource type="Texture2D" uid="uid://dwol0u5vm78ot" path="res://Asset/Book/book_book_pages.png" id="2_o4pju"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iqvos"]

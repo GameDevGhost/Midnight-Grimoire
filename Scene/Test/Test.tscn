@@ -1,18 +1,28 @@
 [gd_scene format=3 uid="uid://bg2mhw5v1bl2a"]
 
-[ext_resource type="PackedScene" uid="uid://cbugkholjgcmx" path="res://Scene/Book/Book.tscn" id="1_0lwbr"]
+[ext_resource type="PackedScene" uid="uid://cbugkholjgcmx" path="res://Scene/Object/Book/Book.tscn" id="1_0lwbr"]
+[ext_resource type="PackedScene" uid="uid://cg27wwl38v6lc" path="res://Scene/Object/Room/Room.tscn" id="1_4m1ay"]
+[ext_resource type="PackedScene" uid="uid://dbknfl7e15go8" path="res://Scene/Object/Shelf/Shelf.tscn" id="2_7xr10"]
 [ext_resource type="Resource" uid="uid://dyhn8xch2pyo0" path="res://Resource/BookData/Test_Book.tres" id="2_ajmn7"]
 [ext_resource type="Resource" uid="uid://cpa4ddb6q1ycf" path="res://Resource/BookData/Orlam.tres" id="3_os4f8"]
 
 [node name="Test" type="Node3D" unique_id=459415620]
 
+[node name="room-test" parent="." unique_id=538203889 instance=ExtResource("1_4m1ay")]
+
+[node name="shelf-test" parent="." unique_id=1910296249 instance=ExtResource("2_7xr10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9319654, 4.7683716e-07, 1.1413383)
+
 [node name="book2" parent="." unique_id=2082488170 instance=ExtResource("1_0lwbr")]
-transform = Transform3D(-0.41568133, 0, -0.90951025, 0, 1, 0, 0.90951025, 0, -0.41568133, -0.21768993, 0, -0.0014098883)
+transform = Transform3D(-0.41568133, 0, -0.90951025, 0, 1, 0, 0.90951025, 0, -0.41568133, 3.3065891, 1.9099574, 4.6277947)
 Data = ExtResource("3_os4f8")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1847429545]
-transform = Transform3D(0.9943451, 0, 0.106196776, 0, 1, 0, -0.106196776, 0, 0.9943451, 0, 0, 0.6818704)
+transform = Transform3D(0.9943452, 0, 0.10619678, 0, 1, 0, -0.10619678, 0, 0.9943452, 3.5242786, 1.9099574, 5.311075)
 
 [node name="book" parent="." unique_id=187453097 instance=ExtResource("1_0lwbr")]
-transform = Transform3D(-0.72524065, 0, 0.68849546, 0, 1, 0, -0.68849546, 0, -0.72524065, 0.08791444, 0, -0.2778418)
+transform = Transform3D(-0.72524065, 0, 0.68849546, 0, 1, 0, -0.68849546, 0, -0.72524065, 3.612193, 1.9099574, 4.351363)
 Data = ExtResource("2_ajmn7")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=787566822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.651443, 0.61351013, 3.5349846)

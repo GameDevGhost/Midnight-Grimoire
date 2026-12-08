@@ -1,7 +1,8 @@
 ## 12/7/26 (Monday)
-- [ ] Import single room/floor
-- [ ] Import bookcase
-- [ ] Verify size with current book
+- [x] Import single room/floor
+- [x] Import bookcase
+- [x] Verify size with current book
+- [x] * started porting 1st Person Controller
 
 ## 12/8/26 (Tuesday)
 - [ ] Make static bookstack
