@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgcobw3asscnv"
-path.s3tc="res://.godot/imported/red_book_poe_wrap.png-a8a2f5e9af03af047432091addb39f8a.s3tc.ctex"
+uid="uid://dlqymufo7ef5g"
+path.s3tc="res://.godot/imported/black_wrap.png-817c251668a0b349701abee580c05d9f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "db4e4c3cd1cf28e7e1553add95bee4eb"
+"md5": "29d71d0ef93e727f53107a69b282ac26"
 }
 
 [deps]
 
-source_file="res://Asset/Book/red_book_poe_wrap.png"
-dest_files=["res://.godot/imported/red_book_poe_wrap.png-a8a2f5e9af03af047432091addb39f8a.s3tc.ctex"]
+source_file="res://Asset/Book/black_wrap.png"
+dest_files=["res://.godot/imported/black_wrap.png-817c251668a0b349701abee580c05d9f.s3tc.ctex"]
 
 [params]
 

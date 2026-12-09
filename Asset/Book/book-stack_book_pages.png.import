@@ -2,17 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgiqnusbbe180"
-path.s3tc="res://.godot/imported/pure_brown_book_daughter_wrap.png-a40269888b5254499c2a4ba7b0ada1e4.s3tc.ctex"
+uid="uid://dlm0y05l2yp7u"
+path.s3tc="res://.godot/imported/book-stack_book_pages.png-45078c04d49e6478a8a85cf2fac91be4.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
+generator_parameters={
+"md5": "f18947ab051afb538210fa437df000b5"
+}
 
 [deps]
 
-source_file="res://Asset/Book/pure_brown_book_daughter_wrap.png"
-dest_files=["res://.godot/imported/pure_brown_book_daughter_wrap.png-a40269888b5254499c2a4ba7b0ada1e4.s3tc.ctex"]
+source_file="res://Asset/Book/book-stack_book_pages.png"
+dest_files=["res://.godot/imported/book-stack_book_pages.png-45078c04d49e6478a8a85cf2fac91be4.s3tc.ctex"]
 
 [params]
 

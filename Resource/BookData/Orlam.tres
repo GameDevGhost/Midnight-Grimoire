@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BookData" format=3 uid="uid://cpa4ddb6q1ycf"]
 
 [ext_resource type="Script" uid="uid://vdsuydeh315o" path="res://Resource/BookData/BookData.cs" id="1_0yj0n"]
-[ext_resource type="Texture2D" uid="uid://cjdxk3223pgsn" path="res://Asset/Book/gray_book_orlam_wrap.png" id="1_6ao1h"]
+[ext_resource type="Texture2D" uid="uid://cjdxk3223pgsn" path="res://Asset/Book/gray_wrap.png" id="1_6ao1h"]
 
 [resource]
 script = ExtResource("1_0yj0n")

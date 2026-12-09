@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxt8rfcewrcp5"
-path.s3tc="res://.godot/imported/purple_book_lighthouse_wrap.png-f1de3b90f9ac3991a9a46f88ffdac10f.s3tc.ctex"
+uid="uid://cjdxk3223pgsn"
+path.s3tc="res://.godot/imported/gray_wrap.png-d1fc05871bf195992c6834998a83f450.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "20a5ce206665316cde101408ebf00712"
+"md5": "7d92774907a89c1f29dedca3288e56ee"
 }
 
 [deps]
 
-source_file="res://Asset/Book/purple_book_lighthouse_wrap.png"
-dest_files=["res://.godot/imported/purple_book_lighthouse_wrap.png-f1de3b90f9ac3991a9a46f88ffdac10f.s3tc.ctex"]
+source_file="res://Asset/Book/gray_wrap.png"
+dest_files=["res://.godot/imported/gray_wrap.png-d1fc05871bf195992c6834998a83f450.s3tc.ctex"]
 
 [params]
 

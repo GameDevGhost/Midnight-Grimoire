@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://csrmotkyxrg11"
-path.s3tc="res://.godot/imported/green_book_hallam_wrap.png-32f51a02e8fe484e24e887ff3460be23.s3tc.ctex"
+uid="uid://cgcobw3asscnv"
+path.s3tc="res://.godot/imported/red_wrap.png-80c387ac2bf752b7e7b542af93c1bedd.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "bb24b5f9dc6f6eddfd72db008df9de1a"
+"md5": "db4e4c3cd1cf28e7e1553add95bee4eb"
 }
 
 [deps]
 
-source_file="res://Asset/Book/green_book_hallam_wrap.png"
-dest_files=["res://.godot/imported/green_book_hallam_wrap.png-32f51a02e8fe484e24e887ff3460be23.s3tc.ctex"]
+source_file="res://Asset/Book/red_wrap.png"
+dest_files=["res://.godot/imported/red_wrap.png-80c387ac2bf752b7e7b542af93c1bedd.s3tc.ctex"]
 
 [params]
 

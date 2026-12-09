@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjdxk3223pgsn"
-path.s3tc="res://.godot/imported/gray_book_orlam_wrap.png-40263c338829c60df1768a643046584b.s3tc.ctex"
+uid="uid://cxt8rfcewrcp5"
+path.s3tc="res://.godot/imported/purple_wrap.png-311ac53970b532235fe8d7db3c515305.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "7d92774907a89c1f29dedca3288e56ee"
+"md5": "20a5ce206665316cde101408ebf00712"
 }
 
 [deps]
 
-source_file="res://Asset/Book/gray_book_orlam_wrap.png"
-dest_files=["res://.godot/imported/gray_book_orlam_wrap.png-40263c338829c60df1768a643046584b.s3tc.ctex"]
+source_file="res://Asset/Book/purple_wrap.png"
+dest_files=["res://.godot/imported/purple_wrap.png-311ac53970b532235fe8d7db3c515305.s3tc.ctex"]
 
 [params]
 
