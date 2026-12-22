@@ -9,7 +9,7 @@ public partial class BookStack : Node3D
     private MeshInstance3D _bookMesh3;
     private MeshInstance3D _bookMesh4;
 
-    private const Array<Texture2D> _meshesToSelectFrom = [
+    private readonly Array<Texture2D> _meshesToSelectFrom = [
         GD.Load<Texture2D>(applyImageToPath("black_wrap")),
         GD.Load<Texture2D>(applyImageToPath("brown_brown_wrap")),
         GD.Load<Texture2D>(applyImageToPath("brown_gold_wrap")),
