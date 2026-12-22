@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ybe4fds4b1a0"]
+
+[ext_resource type="PackedScene" uid="uid://ctp0kr2d7an7n" path="res://Asset/Book/Bookcase.glb" id="1_5nfri"]
+
+[node name="Bookcase" type="Node3D" unique_id=1632489342]
+
+[node name="Bookcase" parent="." unique_id=477129706 instance=ExtResource("1_5nfri")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1034472, 0, 0.23442268)
