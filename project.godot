@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Midnight-Grimoire"
-run/main_scene="uid://bg2mhw5v1bl2a"
+run/main_scene="uid://cifcxa8me5b08"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
