@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://dbknfl7e15go8" path="res://Scene/Object/Shelf/Shelf.tscn" id="2_7xr10"]
 [ext_resource type="Resource" uid="uid://dyhn8xch2pyo0" path="res://Resource/BookData/Test_Book.tres" id="2_ajmn7"]
 [ext_resource type="Resource" uid="uid://cpa4ddb6q1ycf" path="res://Resource/BookData/Orlam.tres" id="3_os4f8"]
+[ext_resource type="PackedScene" uid="uid://bl7wu2auyoj0m" path="res://Scene/Object/Book/BookStack.tscn" id="6_7xr10"]
+[ext_resource type="PackedScene" uid="uid://i7suqvg1m7ao" path="res://Scene/Character/Character.tscn" id="7_chxyx"]
 
 [node name="Test" type="Node3D" unique_id=459415620]
 
@@ -17,12 +19,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9319654, 4.7683716e-07, 1.1
 transform = Transform3D(-0.41568133, 0, -0.90951025, 0, 1, 0, 0.90951025, 0, -0.41568133, 3.3065891, 1.9099574, 4.6277947)
 Data = ExtResource("3_os4f8")
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1847429545]
-transform = Transform3D(0.9943452, 0, 0.10619678, 0, 1, 0, -0.10619678, 0, 0.9943452, 3.5242786, 1.9099574, 5.311075)
-
 [node name="book" parent="." unique_id=187453097 instance=ExtResource("1_0lwbr")]
 transform = Transform3D(-0.72524065, 0, 0.68849546, 0, 1, 0, -0.68849546, 0, -0.72524065, 3.612193, 1.9099574, 4.351363)
 Data = ExtResource("2_ajmn7")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=787566822]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.651443, 0.61351013, 3.5349846)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.651443, 2.8705027, 5.298486)
+
+[node name="book-stack" parent="." unique_id=950369733 instance=ExtResource("6_7xr10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.496373, 1.5967046, 1.2319183)
+
+[node name="Character" parent="." unique_id=1408999749 instance=ExtResource("7_chxyx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6090322, 0.1314289, 3.9446917)

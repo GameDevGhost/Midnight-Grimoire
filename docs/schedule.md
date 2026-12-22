@@ -5,24 +5,21 @@
 - [x] * started porting 1st Person Controller
 
 ## 12/8/26 (Tuesday)
-- [ ] Make static bookstack
-- [ ] Alternating size/texture?
+- [x] Make static bookstack
+- [x] Alternating size/texture?
 
-## 12/9/26 (Wednesday)
-- [ ] Populate book cases with bookstacks
-- [ ] Include single books
+## 12/9/26-12/18/26
 
-## 12/10/26 (Thursday)
-- [ ] Make simple 1st Person Controller
-- [ ] Center point (what is this thing called?)
+- SICK AF
 
-## 12/11/26 (Friday)
-- [ ] Highlight book when aiming and close
-    - Raycast? + distance modifier
-    - Book title popup
-- [ ] Record ep 1 audio
+## 12/18/26
 
-## Extras
-- [ ] Spruce Shots
-- [ ] Pick up book/put book back
-- [ ] The Dweller mock up
+- [x] Controller movement
+- [ ] Plan TODOs
+
+## Christmas Break (Next TODO)
+
+- [ ] Multi-mesh? Eh, took much work for now. Make static bookcase with book openings in blender
+- [ ] RigidBody/Highlightable Book
+- [ ] Candle in blender -> light in godot
+- [ ] Centerpoint (damn what is this called?)

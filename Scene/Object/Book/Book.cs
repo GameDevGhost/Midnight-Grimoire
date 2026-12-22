@@ -10,7 +10,6 @@ public partial class Book : Node3D
     {
         _mesh = GetChild<MeshInstance3D>(0);
 
-        var coverMat = new StandardMaterial3D { AlbedoTexture = Data.CoverImage };
-        _mesh.SetSurfaceOverrideMaterial(0, coverMat);
+        _mesh.SetSurfaceOverrideMaterial(0, new StandardMaterial3D { AlbedoTexture = Data.CoverImage });
     }
 }
