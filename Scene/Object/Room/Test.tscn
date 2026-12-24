@@ -1,0 +1,161 @@
+[gd_scene format=3 uid="uid://lg268lkh7n7d"]
+
+[ext_resource type="PackedScene" uid="uid://qyvjc05qywsq" path="res://Scene/Object/Room/Parts/Floor.tscn" id="1_xva8k"]
+[ext_resource type="PackedScene" uid="uid://xayxfwosjvfy" path="res://Scene/Object/Room/Parts/Wall.tscn" id="2_htj2k"]
+[ext_resource type="PackedScene" uid="uid://i7suqvg1m7ao" path="res://Scene/Character/Character.tscn" id="3_p27ws"]
+[ext_resource type="PackedScene" uid="uid://dabmdyn5e4xuv" path="res://Scene/Object/Book/Bookcase-Full.tscn" id="4_x55km"]
+
+[node name="Test" type="Node3D" unique_id=284557091]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1307643546]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -7, 8, 0)
+light_energy = 2.348
+
+[node name="Character" parent="." unique_id=1408999749 instance=ExtResource("3_p27ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 1)
+
+[node name="Floor-Sections" type="Node3D" parent="." unique_id=1131814487]
+
+[node name="Floor9" parent="Floor-Sections" unique_id=1317596529 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -2)
+
+[node name="Floor10" parent="Floor-Sections" unique_id=712636088 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -2)
+
+[node name="Floor11" parent="Floor-Sections" unique_id=2141275181 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -6)
+
+[node name="Floor12" parent="Floor-Sections" unique_id=208884504 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -6)
+
+[node name="Floor13" parent="Floor-Sections" unique_id=1666391311 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 6)
+
+[node name="Floor14" parent="Floor-Sections" unique_id=906783913 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 6)
+
+[node name="Floor15" parent="Floor-Sections" unique_id=2083242720 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 2)
+
+[node name="Floor16" parent="Floor-Sections" unique_id=1646220797 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 2)
+
+[node name="Floor5" parent="Floor-Sections" unique_id=1969749714 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+
+[node name="Floor6" parent="Floor-Sections" unique_id=7962648 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2)
+
+[node name="Floor7" parent="Floor-Sections" unique_id=287352299 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -6)
+
+[node name="Floor8" parent="Floor-Sections" unique_id=489491145 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -6)
+
+[node name="Floor" parent="Floor-Sections" unique_id=971711423 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
+
+[node name="Floor2" parent="Floor-Sections" unique_id=482050621 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 6)
+
+[node name="Floor3" parent="Floor-Sections" unique_id=176437943 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="Floor4" parent="Floor-Sections" unique_id=1768127175 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 2)
+
+[node name="Floor17" parent="Floor-Sections" unique_id=673732634 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -2)
+
+[node name="Floor18" parent="Floor-Sections" unique_id=1225691741 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -6)
+
+[node name="Floor19" parent="Floor-Sections" unique_id=31875603 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, 6)
+
+[node name="Floor20" parent="Floor-Sections" unique_id=908096447 instance=ExtResource("1_xva8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, 2)
+
+[node name="Wall-Sections" type="Node3D" parent="." unique_id=1677233642]
+
+[node name="Wall13" parent="Wall-Sections" unique_id=2044152274 instance=ExtResource("2_htj2k")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -16, 0, -6)
+
+[node name="Wall14" parent="Wall-Sections" unique_id=92748827 instance=ExtResource("2_htj2k")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -16, 0, -1.9999998)
+
+[node name="Wall5" parent="Wall-Sections" unique_id=771208925 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, 8)
+
+[node name="Wall" parent="Wall-Sections" unique_id=101671311 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 8)
+
+[node name="Wall2" parent="Wall-Sections" unique_id=406895823 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 8)
+
+[node name="Wall3" parent="Wall-Sections" unique_id=590769944 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 8)
+
+[node name="Wall4" parent="Wall-Sections" unique_id=1356407823 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 8)
+
+[node name="Wall6" parent="Wall-Sections" unique_id=1292801221 instance=ExtResource("2_htj2k")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -16, 0, 2.0000002)
+
+[node name="Wall7" parent="Wall-Sections" unique_id=1118831959 instance=ExtResource("2_htj2k")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -16, 0, 6)
+
+[node name="Wall8" parent="Wall-Sections" unique_id=1083869975 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -8)
+
+[node name="Wall9" parent="Wall-Sections" unique_id=399799290 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -8)
+
+[node name="Wall10" parent="Wall-Sections" unique_id=1647242760 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -8)
+
+[node name="Wall11" parent="Wall-Sections" unique_id=1784993170 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -8)
+
+[node name="Wall12" parent="Wall-Sections" unique_id=1830607795 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -8)
+
+[node name="Wall15" parent="Wall-Sections" unique_id=291089600 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 3.999999, 0, 6.0000014)
+
+[node name="Wall16" parent="Wall-Sections" unique_id=2002336723 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 3.9999995, 0, 2.0000014)
+
+[node name="Wall17" parent="Wall-Sections" unique_id=1458895771 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4, 0, -1.9999986)
+
+[node name="Wall18" parent="Wall-Sections" unique_id=1630459668 instance=ExtResource("2_htj2k")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4, 0, -5.999999)
+
+[node name="Bookcases" type="Node3D" parent="." unique_id=81664853]
+
+[node name="BookcaseFull3" parent="Bookcases" unique_id=1495869501 instance=ExtResource("4_x55km")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -11, 0, 7)
+
+[node name="BookcaseFull4" parent="Bookcases" unique_id=1023657721 instance=ExtResource("4_x55km")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -10, 0, 7)
+
+[node name="BookcaseFull" parent="Bookcases" unique_id=274484154 instance=ExtResource("4_x55km")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -9, 0, 7)
+
+[node name="BookcaseFull2" parent="Bookcases" unique_id=404046605 instance=ExtResource("4_x55km")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8, 0, 7)
+
+[node name="BookcaseFull5" parent="Bookcases" unique_id=459507005 instance=ExtResource("4_x55km")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -8.999999, 0, 3.999998)
+
+[node name="BookcaseFull6" parent="Bookcases" unique_id=1967841903 instance=ExtResource("4_x55km")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -9.999999, 0, 3.999998)
+
+[node name="BookcaseFull7" parent="Bookcases" unique_id=903258275 instance=ExtResource("4_x55km")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -10.999999, 0, 3.9999986)
+
+[node name="BookcaseFull8" parent="Bookcases" unique_id=2119950350 instance=ExtResource("4_x55km")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -11.999998, 0, 3.999999)
+
+[editable path="Character"]

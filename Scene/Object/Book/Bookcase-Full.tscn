@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dabmdyn5e4xuv"]
+
+[ext_resource type="PackedScene" uid="uid://bqdiqdlvh0gag" path="res://Asset/Book/Bookcase_Full.glb" id="1_4tqsh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lslib"]
+
+[node name="BookcaseFull" type="Node3D" unique_id=1495869501]
+
+[node name="Bookcase_Full" parent="." unique_id=1899225457 instance=ExtResource("1_4tqsh")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Bookcase_Full" unique_id=214241500]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bookcase_Full/StaticBody3D" unique_id=1367085122]
+transform = Transform3D(1, 0, 0, 0, 2, 0, 0, 0, 0.25, 0.5, 1, 0.125)
+shape = SubResource("BoxShape3D_lslib")

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://xayxfwosjvfy"]
+
+[ext_resource type="PackedScene" uid="uid://dlktkx24bqjae" path="res://Asset/Room/wall.glb" id="1_5qea7"]
+
+[node name="Wall" type="Node3D" unique_id=2044152274]
+
+[node name="wall" parent="." unique_id=1943061931 instance=ExtResource("1_5qea7")]
+
+[editable path="wall"]

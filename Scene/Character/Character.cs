@@ -17,20 +17,13 @@ public partial class Character : CharacterBody3D
 
 	public override void _Ready()
 	{
-		_camera = GetNode<Camera3D>("%Camera3D");
+		_camera = GetNode<Camera3D>("Head/Camera3D");
 		_headPosition = GetNode<Node3D>("Head");
 		_collisionShape = GetNode<CollisionShape3D>("CollisionShape3D");
-		_eyeline = GetNode<RayCast3D>("%RayCast3D");
+		_eyeline = GetNode<RayCast3D>("Head/Camera3D/RayCast3D");
 		_eyeline.AddException(this); // don't hit your own capsule
 
 		Input.MouseMode = Input.MouseModeEnum.Captured;
-
-		AddKeyAction("move_forward", Key.W);
-		AddKeyAction("move_back", Key.S);
-		AddKeyAction("move_left", Key.A);
-		AddKeyAction("move_right", Key.D);
-		AddKeyAction("jump", Key.Space);
-		AddKeyAction("sprint", Key.Shift);
 	}
 
 	public override void _UnhandledInput(InputEvent @event)
@@ -90,12 +83,5 @@ public partial class Character : CharacterBody3D
 		// 	hit?.SetHighlighted(true);
 		// 	_current = hit;
 		// }
-	}
-
-	private static void AddKeyAction(string action, Key key)
-	{
-		if (InputMap.HasAction(action)) return;
-		InputMap.AddAction(action);
-		InputMap.ActionAddEvent(action, new InputEventKey { PhysicalKeycode = key });
 	}
 }
